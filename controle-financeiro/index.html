@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Controle Financeiro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Controle financeiro</h1>
+
+    <section class="resumo">
+      <div class="caixa"><span>Receitas</span><strong id="receitas" class="verde">R$ 0,00</strong></div>
+      <div class="caixa"><span>Despesas</span><strong id="despesas" class="vermelho">R$ 0,00</strong></div>
+      <div class="caixa"><span>Saldo</span><strong id="saldo">R$ 0,00</strong></div>
+    </section>
+
+    <form id="form" class="form">
+      <input type="text" id="descricao" placeholder="Descrição (ex: Mercado)" maxlength="40" required>
+      <input type="number" id="valor" placeholder="Valor" min="0.01" step="0.01" required>
+      <select id="tipo">
+        <option value="receita">Receita</option>
+        <option value="despesa" selected>Despesa</option>
+      </select>
+      <button type="submit">Adicionar</button>
+    </form>
+
+    <ul id="lista" class="lista"></ul>
+    <p id="vazio" class="vazio">Nenhum lançamento ainda.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

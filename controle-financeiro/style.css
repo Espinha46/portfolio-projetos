@@ -1,0 +1,79 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 24px 12px;
+  background: #0f172a;
+  color: #f8fafc;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  width: 520px;
+  max-width: 100%;
+  background: #1e293b;
+  border-radius: 16px;
+  padding: 24px;
+  align-self: flex-start;
+}
+
+h1 { margin-top: 0; text-align: center; }
+
+.resumo { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 20px; }
+.caixa { background: #0f172a; border-radius: 10px; padding: 12px; text-align: center; }
+.caixa span { display: block; font-size: 0.8rem; color: #94a3b8; margin-bottom: 4px; }
+.caixa strong { font-size: 1.05rem; }
+.verde { color: #86efac; }
+.vermelho { color: #fca5a5; }
+
+.form { display: grid; grid-template-columns: 1fr 110px; gap: 8px; margin-bottom: 20px; }
+.form input[type="text"] { grid-column: span 2; }
+.form select { grid-column: span 1; }
+
+input, select {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  font-size: 0.95rem;
+}
+
+button[type="submit"] {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #0ea5e9;
+  color: white;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.lista { list-style: none; padding: 0; margin: 0; }
+
+.lista li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  background: #0f172a;
+  border-radius: 8px;
+  border-left: 4px solid #64748b;
+}
+
+.lista li.receita { border-left-color: #22c55e; }
+.lista li.despesa { border-left-color: #ef4444; }
+.lista .valor { font-weight: bold; margin-left: auto; }
+.lista button {
+  border: none;
+  background: transparent;
+  color: #94a3b8;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+.lista button:hover { color: #fca5a5; }
+
+.vazio { text-align: center; color: #94a3b8; }
