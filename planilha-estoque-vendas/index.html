@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planilha de estoque e vendas | Projeto modelo</title>
+  <meta name="claude:search" content="Página de demonstração de uma planilha de controle de estoque e vendas de um mercadinho fictício. Mostra resumo do mês com lucro e margem, barras por categoria, resumo de um dia escolhido e tabela de estoque com alerta de reposição, e oferece o arquivo .xlsx. Azul, com cartões de números e tabelas.">
+  <meta name="description" content="Planilha modelo de controle de estoque e vendas, com lucro por venda, resumo do dia e do mês e alerta de estoque baixo.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container">
+      <p class="tag">Projeto de planilha · Google Planilhas e Excel</p>
+      <h1>Controle de estoque e vendas</h1>
+      <p class="texto">Planilha modelo do Empório Vila Serena, um mercadinho fictício. Você lança as vendas e as entradas de mercadoria, e ela calcula sozinha o estoque, o lucro de cada venda (já tirando a entrega) e o resumo do dia e do mês.</p>
+      <div class="botoes">
+        <a class="btn" href="controle-estoque-vendas.xlsx" download>⬇ Baixar a planilha (.xlsx)</a>
+        <a class="btn btn--vazado" href="#como-usar">Como abrir no Google Planilhas</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <p class="nota">Abaixo, a mesma planilha funcionando no navegador, com os dados de exemplo de dezembro de 2026. As contas são as mesmas fórmulas das abas.</p>
+
+    <section class="bloco">
+      <h2>Resumo do mês <small>(aba Resumo)</small></h2>
+      <div class="numeros">
+        <div class="numero"><span>Vendas</span><strong id="mes-vendas"></strong></div>
+        <div class="numero"><span>Custo dos produtos</span><strong id="mes-custo"></strong></div>
+        <div class="numero"><span>Gasto com entrega</span><strong id="mes-entrega"></strong></div>
+        <div class="numero numero--destaque"><span>Lucro</span><strong id="mes-lucro"></strong></div>
+        <div class="numero"><span>Margem</span><strong id="mes-margem"></strong></div>
+        <div class="numero"><span>Ticket médio</span><strong id="mes-ticket"></strong></div>
+      </div>
+      <h3>Vendas e lucro por categoria</h3>
+      <div class="legenda"><span class="ponto ponto--venda"></span> Vendas <span class="ponto ponto--lucro"></span> Lucro</div>
+      <div id="grafico" class="grafico"></div>
+    </section>
+
+    <section class="bloco">
+      <h2>Resumo do dia</h2>
+      <label class="campo">Escolha o dia <input type="date" id="dia"></label>
+      <div class="numeros numeros--tres">
+        <div class="numero"><span>Vendas do dia</span><strong id="dia-vendas"></strong></div>
+        <div class="numero numero--destaque"><span>Lucro do dia</span><strong id="dia-lucro"></strong></div>
+        <div class="numero"><span>Itens vendidos</span><strong id="dia-itens"></strong></div>
+      </div>
+      <div class="rolagem">
+        <table id="tabela-dia">
+          <thead><tr><th>Produto</th><th>Qtd</th><th>Total</th><th>Entrega</th><th>Lucro</th><th>Pagamento</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="bloco">
+      <h2>Estoque <small>(aba Produtos)</small></h2>
+      <p class="alerta-caixa" id="alerta"></p>
+      <div class="rolagem">
+        <table id="tabela-produtos">
+          <thead><tr><th>Código</th><th>Produto</th><th>Categoria</th><th>Custo</th><th>Preço</th><th>Margem</th><th>Estoque</th><th>Mínimo</th><th>Situação</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="bloco" id="como-usar">
+      <h2>Como a planilha funciona</h2>
+      <ol class="passos">
+        <li><strong>Produtos:</strong> cadastro com custo, preço, estoque inicial e estoque mínimo. A margem, as entradas, os vendidos, o estoque atual e a situação (OK, REPOR ou ZERADO) são fórmula. A linha fica vermelha quando chega no mínimo.</li>
+        <li><strong>Entradas:</strong> cada compra de mercadoria. Digita o código e a quantidade, o nome e o custo vêm sozinhos.</li>
+        <li><strong>Vendas:</strong> data, código, quantidade, custo da entrega e forma de pagamento (lista pronta). Preço, custo e lucro são calculados na linha.</li>
+        <li><strong>Resumo:</strong> troca o dia e o mês nas células azuis e vê vendas, lucro, margem, ticket médio, produtos pra repor e gráfico por categoria.</li>
+      </ol>
+      <p>No Google Planilhas: <strong>Arquivo → Importar → Fazer upload</strong> e escolha o .xlsx. As fórmulas são as mesmas nos dois (SOMASES, PROCV, SE, CONT.SE), então funciona igual no Excel.</p>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Empório Vila Serena é uma empresa fictícia. Planilha modelo feita por José Espinha pra portfólio, com dados de exemplo.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

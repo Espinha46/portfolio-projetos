@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lanchonete Rua Sete | Cardápio digital modelo</title>
+  <meta name="claude:search" content="Cardápio digital modelo de uma lanchonete fictícia, feito pro celular. O visitante navega por abas de lanches, porções, bebidas e sobremesas, monta o pedido num carrinho com entrega ou retirada e envia pelo WhatsApp. Vermelho e amarelo. Parece um cardápio de delivery.">
+  <meta name="description" content="Cardápio digital modelo de uma lanchonete fictícia, com categorias, carrinho e pedido pelo WhatsApp.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="topo__marca">
+      <div class="logo">🍔</div>
+      <div>
+        <h1>Lanchonete Rua Sete</h1>
+        <p>Lanche na chapa · Entrega e retirada · Seg a sáb, 18h às 23h30</p>
+      </div>
+    </div>
+    <nav class="abas" id="abas"></nav>
+  </header>
+
+  <main class="cardapio" id="cardapio"></main>
+
+  <button class="barra-carrinho" id="abrir-carrinho" hidden>
+    <span id="barra-qtd">0 itens</span>
+    <strong>Ver pedido</strong>
+    <span id="barra-total">R$ 0,00</span>
+  </button>
+
+  <div class="fundo" id="fundo" hidden></div>
+  <aside class="carrinho" id="carrinho" aria-label="Seu pedido" aria-hidden="true">
+    <div class="carrinho__topo">
+      <h2>Seu pedido</h2>
+      <button class="fechar" id="fechar-carrinho" aria-label="Fechar">✕</button>
+    </div>
+    <ul class="itens" id="itens"></ul>
+    <form id="form-pedido" class="pedido" novalidate>
+      <label>Observação <input name="obs" placeholder="Ex.: sem cebola no X-Salada"></label>
+      <fieldset class="tipo">
+        <label><input type="radio" name="tipo" value="entrega" checked> Entrega (R$ 6,00)</label>
+        <label><input type="radio" name="tipo" value="retirada"> Retirar no balcão</label>
+      </fieldset>
+      <label id="campo-endereco">Endereço <input name="endereco" placeholder="Rua, número e bairro"></label>
+      <label>Pagamento
+        <select name="pagamento">
+          <option>Pix</option><option>Cartão na entrega</option><option>Dinheiro</option>
+        </select>
+      </label>
+      <label id="campo-troco" hidden>Troco pra quanto? <input name="troco" inputmode="decimal" placeholder="Ex.: 100"></label>
+      <div class="totais">
+        <p><span>Subtotal</span><span id="subtotal">R$ 0,00</span></p>
+        <p><span>Entrega</span><span id="taxa">R$ 6,00</span></p>
+        <p class="total"><span>Total</span><span id="total">R$ 0,00</span></p>
+      </div>
+      <p class="erro" id="erro" aria-live="polite"></p>
+      <button type="submit" class="btn">Enviar pedido no WhatsApp</button>
+    </form>
+  </aside>
+
+  <footer class="rodape">
+    <p>Lanchonete Rua Sete é fictícia. Cardápio modelo feito por José Espinha pra portfólio. Preços e telefone são de exemplo.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

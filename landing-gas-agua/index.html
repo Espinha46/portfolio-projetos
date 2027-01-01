@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ipê Gás e Água | Site modelo</title>
+  <meta name="claude:search" content="Site modelo de uma distribuidora fictícia de gás e água de bairro. O visitante escolhe botijão ou galão com botões de mais e menos, consulta se o bairro tem entrega e envia o pedido pelo WhatsApp. Azul e laranja, botões fixos de ligar e WhatsApp. Parece uma landing page de comércio local.">
+  <meta name="description" content="Landing page modelo de uma distribuidora fictícia de gás e água, feita em HTML, CSS e JavaScript.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container topo__linha">
+      <a href="#inicio" class="logo">🔥 Ipê <span>Gás e Água</span></a>
+      <span class="status" id="status">Verificando horário...</span>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="container">
+        <p class="hero__tag">Entrega no bairro em até 40 minutos</p>
+        <h1>Acabou o gás? Chama no WhatsApp que a gente leva</h1>
+        <p class="hero__texto">Botijão de gás, galão de água e troca de registro, com entregador do próprio bairro e preço na tela antes de pedir.</p>
+        <div class="hero__botoes">
+          <a href="#produtos" class="btn">Ver preços</a>
+          <a href="#entrega" class="btn btn--vazado">Entrega no meu bairro?</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="produtos" class="secao">
+      <div class="container">
+        <h2>Produtos e preços</h2>
+        <p class="sub">Escolha a quantidade e o pedido vai montado pro WhatsApp.</p>
+        <div class="produtos" id="lista-produtos"></div>
+        <div class="resumo" id="resumo">
+          <div>
+            <strong id="resumo-total">R$ 0,00</strong>
+            <span id="resumo-itens">Nenhum item escolhido</span>
+          </div>
+          <button class="btn" id="btn-pedido" disabled>Pedir pelo WhatsApp</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="entrega" class="secao secao--clara">
+      <div class="container entrega">
+        <div>
+          <h2>Onde a gente entrega</h2>
+          <p class="sub">Digite seu bairro pra ver se está na área e quanto custa a entrega.</p>
+          <form class="busca" id="form-bairro">
+            <input type="text" id="bairro" list="bairros" placeholder="Ex.: Jardim Primavera" autocomplete="off">
+            <datalist id="bairros"></datalist>
+            <button class="btn" type="submit">Consultar</button>
+          </form>
+          <p class="resposta" id="resposta-bairro" aria-live="polite"></p>
+        </div>
+        <ul class="bairros" id="lista-bairros"></ul>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="container duas">
+        <div>
+          <h2>Horário</h2>
+          <ul class="horario">
+            <li><span>Segunda a sexta</span><strong>7h às 20h</strong></li>
+            <li><span>Sábado</span><strong>7h às 18h</strong></li>
+            <li><span>Domingo e feriado</span><strong>8h às 13h</strong></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Formas de pagamento</h2>
+          <ul class="pagamentos">
+            <li>💠 Pix</li>
+            <li>💳 Cartão de débito e crédito na maquininha</li>
+            <li>💵 Dinheiro (o entregador leva troco até R$ 100)</li>
+            <li>🎫 Vale-gás</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao--clara">
+      <div class="container">
+        <h2>Por que pedir com a gente</h2>
+        <div class="cards">
+          <article class="card"><div class="card__icone">🛵</div><h3>Entrega rápida</h3><p>Moto saindo da loja do bairro, sem depender de central de outra cidade.</p></article>
+          <article class="card"><div class="card__icone">🔧</div><h3>Instalação inclusa</h3><p>O entregador conecta o botijão e testa vazamento com espuma antes de ir embora.</p></article>
+          <article class="card"><div class="card__icone">✅</div><h3>Botijão lacrado</h3><p>Só trabalhamos com botijão dentro do prazo de requalificação e com lacre.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="fixos">
+    <a href="tel:+5511900000000" class="fixo fixo--tel" aria-label="Ligar">📞 Ligar</a>
+    <a href="#" class="fixo fixo--whats" id="whats-fixo" aria-label="WhatsApp">💬 WhatsApp</a>
+  </div>
+
+  <footer class="rodape">
+    <p>Ipê Gás e Água é uma empresa fictícia. Site modelo feito por José Espinha pra portfólio. Preços, bairros e telefone são de exemplo.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

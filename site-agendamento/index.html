@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio Jacarandá | Site modelo com agendamento</title>
+  <meta name="claude:search" content="Site modelo de um salão de beleza fictício com agendamento. O visitante escolhe serviço, profissional, dia e horário livre, preenche nome e telefone e manda a reserva pelo WhatsApp. Roxo e lilás, com cards de serviços e equipe. Parece um site de barbearia ou salão com agenda online.">
+  <meta name="description" content="Site modelo de um salão fictício, com serviços, escolha de profissional, horários livres e agendamento pelo WhatsApp.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container topo__linha">
+      <a href="#inicio" class="logo">Studio <span>Jacarandá</span></a>
+      <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <nav class="menu">
+        <a href="#servicos">Serviços</a>
+        <a href="#equipe">Equipe</a>
+        <a href="#contato">Endereço</a>
+        <a href="#agendar" class="btn btn--pequeno">Agendar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="container">
+        <p class="hero__tag">Cabelo, unha e barba no mesmo lugar</p>
+        <h1>Escolhe o serviço, vê o horário livre e já deixa marcado</h1>
+        <p class="hero__texto">Sem ficar esperando resposta pra saber se tem vaga. Você monta o agendamento aqui e ele chega pronto no nosso WhatsApp.</p>
+        <a href="#agendar" class="btn">Ver horários livres</a>
+      </div>
+    </section>
+
+    <section id="servicos" class="secao">
+      <div class="container">
+        <h2>Serviços e preços</h2>
+        <div class="cards" id="lista-servicos"></div>
+      </div>
+    </section>
+
+    <section id="equipe" class="secao secao--clara">
+      <div class="container">
+        <h2>Quem vai te atender</h2>
+        <div class="equipe" id="lista-equipe"></div>
+      </div>
+    </section>
+
+    <section id="agendar" class="secao">
+      <div class="container">
+        <h2>Agendar horário</h2>
+        <form id="form-agenda" class="agenda" novalidate>
+          <div class="etapa">
+            <h3><span>1</span> Serviço</h3>
+            <select name="servico" id="servico" required></select>
+          </div>
+          <div class="etapa">
+            <h3><span>2</span> Profissional</h3>
+            <div class="opcoes" id="opcoes-prof"></div>
+          </div>
+          <div class="etapa">
+            <h3><span>3</span> Dia</h3>
+            <div class="dias" id="dias"></div>
+          </div>
+          <div class="etapa">
+            <h3><span>4</span> Horário</h3>
+            <div class="horarios" id="horarios"><p class="vazio">Escolha um dia pra ver os horários.</p></div>
+          </div>
+          <div class="etapa">
+            <h3><span>5</span> Seus dados</h3>
+            <label>Nome <input type="text" name="nome" autocomplete="name" required></label>
+            <label>WhatsApp <input type="tel" name="telefone" placeholder="(11) 90000-0000" autocomplete="tel" required></label>
+          </div>
+          <div class="confirmar">
+            <p id="resumo-agenda" class="resumo">Preencha as etapas acima.</p>
+            <p class="erro" id="erro" aria-live="polite"></p>
+            <button type="submit" class="btn">Confirmar pelo WhatsApp</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section id="contato" class="secao secao--clara">
+      <div class="container contato">
+        <div>
+          <h2>Onde fica</h2>
+          <p>Rua das Palmeiras, 000 · Bairro Exemplo · São Paulo</p>
+          <p>Terça a sexta, 9h às 19h · Sábado, 8h às 17h</p>
+          <p>Domingo e segunda fechado</p>
+        </div>
+        <div class="mapa" aria-hidden="true">📍</div>
+      </div>
+    </section>
+  </main>
+
+  <a href="#" class="whats" id="whats-fixo" aria-label="Falar no WhatsApp">💬</a>
+
+  <footer class="rodape">
+    <p>Studio Jacarandá é um salão fictício. Site modelo feito por José Espinha pra portfólio. Endereço, preços, equipe e telefone são de exemplo.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
