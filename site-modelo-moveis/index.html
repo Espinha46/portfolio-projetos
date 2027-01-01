@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casa Nogueira Planejados | Site modelo</title>
+  <meta name="claude:search" content="Site modelo de uma empresa fictícia de móveis planejados, com serviços, etapas do atendimento, galeria de projetos com filtro, sobre e formulário de orçamento que abre o WhatsApp. Tons de madeira e creme, layout responsivo. Parece um site institucional de marcenaria.">
+  <meta name="description" content="Site modelo de uma empresa fictícia de móveis planejados, feito em HTML, CSS e JavaScript.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container topo__linha">
+      <a href="#inicio" class="logo">Casa Nogueira <span>Planejados</span></a>
+      <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <nav class="menu">
+        <a href="#servicos">Serviços</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#galeria">Projetos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#orcamento" class="btn btn--pequeno">Pedir orçamento</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="container hero__conteudo">
+        <p class="hero__tag">Móveis planejados sob medida</p>
+        <h1>Cada canto da sua casa aproveitado do jeito certo</h1>
+        <p class="hero__texto">Cozinha, quarto, home office e banheiro com projeto em 3D, material de qualidade e montagem feita pela própria equipe.</p>
+        <div class="hero__botoes">
+          <a href="#orcamento" class="btn">Quero um orçamento</a>
+          <a href="#galeria" class="btn btn--vazado">Ver projetos</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" class="secao">
+      <div class="container">
+        <h2>O que a gente faz</h2>
+        <div class="cards">
+          <article class="card">
+            <div class="card__icone">🍳</div>
+            <h3>Cozinhas</h3>
+            <p>Armários, torre quente e ilha pensados pro seu fluxo de uso, do fogão à pia.</p>
+          </article>
+          <article class="card">
+            <div class="card__icone">🛏️</div>
+            <h3>Dormitórios</h3>
+            <p>Guarda-roupa, cabeceira e painel de TV aproveitando até o vão em cima da porta.</p>
+          </article>
+          <article class="card">
+            <div class="card__icone">💻</div>
+            <h3>Home office</h3>
+            <p>Bancada na altura certa, nichos e passagem pros fios ficarem escondidos.</p>
+          </article>
+          <article class="card">
+            <div class="card__icone">🚿</div>
+            <h3>Banheiros</h3>
+            <p>Gabinete e espelheira com material resistente à umidade.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="como-funciona" class="secao secao--clara">
+      <div class="container">
+        <h2>Como funciona</h2>
+        <ol class="passos">
+          <li><strong>1. Medição</strong><span>A gente vai até a sua casa e mede cada parede.</span></li>
+          <li><strong>2. Projeto 3D</strong><span>Você vê como vai ficar antes de aprovar.</span></li>
+          <li><strong>3. Produção</strong><span>Os móveis são feitos sob medida pro seu espaço.</span></li>
+          <li><strong>4. Montagem</strong><span>Equipe própria monta e entrega tudo limpo.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="galeria" class="secao">
+      <div class="container">
+        <h2>Projetos</h2>
+        <div class="filtros">
+          <button class="filtro ativo" data-filtro="todos">Todos</button>
+          <button class="filtro" data-filtro="cozinha">Cozinha</button>
+          <button class="filtro" data-filtro="quarto">Quarto</button>
+          <button class="filtro" data-filtro="office">Home office</button>
+        </div>
+        <div class="galeria">
+          <figure class="foto foto--cozinha" data-tipo="cozinha"><figcaption>Cozinha em L com ilha</figcaption></figure>
+          <figure class="foto foto--quarto" data-tipo="quarto"><figcaption>Guarda-roupa com portas de correr</figcaption></figure>
+          <figure class="foto foto--office" data-tipo="office"><figcaption>Home office com nichos</figcaption></figure>
+          <figure class="foto foto--cozinha2" data-tipo="cozinha"><figcaption>Cozinha compacta de apartamento</figcaption></figure>
+          <figure class="foto foto--quarto2" data-tipo="quarto"><figcaption>Quarto infantil com escrivaninha</figcaption></figure>
+          <figure class="foto foto--office2" data-tipo="office"><figcaption>Bancada dupla de estudo</figcaption></figure>
+        </div>
+        <p class="aviso">As imagens são ilustrações do site modelo. Num site de verdade entram as fotos dos projetos da empresa.</p>
+      </div>
+    </section>
+
+    <section id="sobre" class="secao secao--clara">
+      <div class="container sobre">
+        <div>
+          <h2>Sobre a empresa</h2>
+          <p>A Casa Nogueira é uma marcenaria de bairro que cresceu fazendo móveis pros vizinhos. O foco é simples: medir direito, mostrar o projeto antes e cumprir o prazo combinado.</p>
+          <p>Atendemos casas e apartamentos, do cômodo único até a casa inteira.</p>
+        </div>
+        <ul class="destaques">
+          <li>Projeto 3D antes de fechar</li>
+          <li>Montagem com equipe própria</li>
+          <li>Orçamento sem compromisso</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="orcamento" class="secao">
+      <div class="container">
+        <h2>Peça seu orçamento</h2>
+        <p>Preencha e a mensagem já abre pronta no WhatsApp.</p>
+        <form id="form-orcamento" class="form" novalidate>
+          <label>Nome
+            <input type="text" name="nome" required placeholder="Seu nome">
+          </label>
+          <label>Bairro ou cidade
+            <input type="text" name="local" required placeholder="Ex.: Santo Amaro, São Paulo">
+          </label>
+          <label>Ambiente
+            <select name="ambiente" required>
+              <option value="">Escolha</option>
+              <option>Cozinha</option>
+              <option>Dormitório</option>
+              <option>Home office</option>
+              <option>Banheiro</option>
+              <option>Casa inteira</option>
+            </select>
+          </label>
+          <label>Conte um pouco do que você quer
+            <textarea name="detalhes" rows="4" placeholder="Medidas aproximadas, cores, prazo..."></textarea>
+          </label>
+          <p class="form__erro" aria-live="polite"></p>
+          <button type="submit" class="btn">Enviar pelo WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>Casa Nogueira Planejados é uma empresa fictícia. Site modelo feito por José Oliveira Espinha em HTML, CSS e JavaScript.</p>
+    </div>
+  </footer>
+
+  <a href="#orcamento" class="whats" aria-label="Falar no WhatsApp">💬</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
