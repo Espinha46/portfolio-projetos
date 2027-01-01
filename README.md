@@ -10,6 +10,7 @@ Oi, eu sou o José. Estudo Sistemas de Informação na UNINTER e estou atrás do
 | [Jogo: Adivinhe o Número](./jogo-adivinhe-o-numero) | HTML, CSS, JavaScript | O computador sorteia um número e você tenta acertar em 7 chutes | [Abrir online](https://espinha46.github.io/portfolio-projetos/jogo-adivinhe-o-numero/) |
 | [Contador de Pessoas](./contador-de-pessoas) | HTML, CSS, JavaScript | Controle de entrada e saída com lotação máxima | [Abrir online](https://espinha46.github.io/portfolio-projetos/contador-de-pessoas/) |
 | [Controle Financeiro](./controle-financeiro) | HTML, CSS, JavaScript | Receitas, despesas e saldo, com dados salvos no navegador | [Abrir online](https://espinha46.github.io/portfolio-projetos/controle-financeiro/) |
+| [Site de Móveis Planejados](./site-modelo-moveis) | HTML, CSS, JavaScript | Site modelo de uma marcenaria fictícia: galeria com filtro por ambiente e orçamento que abre pronto no WhatsApp | [Abrir online](https://espinha46.github.io/portfolio-projetos/site-modelo-moveis/) |
 | [Pedra, Papel e Tesoura](./python-pedra-papel-tesoura) | Python | Jogo de terminal contra o computador, com placar | roda no terminal |
 
 Cada pasta tem um README explicando o que o projeto faz e o que eu pratiquei nele.
